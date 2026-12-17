@@ -6,6 +6,7 @@
   <tr><td>1</td><td>Лабораторная работа №4 — Настройка Apache + PHP-FPM в VirtualBox</td><td><a href="Лабы/лаба апаче.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лабораторная работа №5 — Настройка Nginx PHP FPM в VirtualBox</td><td><a href="Лабы/лаба nginx (pdf.io).pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Лабораторная работа №6 — Поисковая оптимизация (SEO)</td><td><a href="Лабы/lab6.pdf">открыть</a></td></tr>
+  <tr><td>4</td><td>Лабораторная работа №7 — Системы аналитики</td><td><a href="Лабы/lab7.pdf">открыть</a></td></tr>
 </table>
 
 <h2>Практические работы</h2>
